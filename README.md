@@ -1,6 +1,8 @@
 # AirbusACARS
 ACARS Airbus simulator for cruise relief practice - master the airways
 
+Click HERE to play>> https://themassageking.github.io/AirbusACARS/
+
 Features: 
 -Simulated departure clearance. 
 -Live TAF/METAR/ATIS retreival 
